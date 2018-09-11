@@ -36,6 +36,6 @@ Specific Rooms Aboard the Space Station
 
 **8 HUD/Ui**
 
-**8 Buildings/Maps**
+**9 Buildings/Maps**
 
-**9 Menus**
+**10 Menus**
