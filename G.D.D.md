@@ -27,7 +27,7 @@ PC
 -Right click while a unit is selected to move that unit
 -Right clicking on an object will interact with it
 <br>
-**First Person**
+**First Person**<br>
 -WASD to move the character
 -Look around using the mouse
 -Right click will fire the weapon
