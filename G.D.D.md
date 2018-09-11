@@ -45,7 +45,7 @@ Heavy Enemies-Take less damage yet will spawn less frequently<br>
 Projectile Enemies- Possess ranged weapons<br>
 Cold Storage Enemy- Large Boss-Like enemy, takes less damage deals much more<br>
 
-**8 Buildings/Maps**
+**8 Buildings/Maps**<br>
 Specific Rooms Aboard the Space Station<br>
 -Life Support: Oxygen reserves are here. If destroyed, health will steadily go down for all units.<br>
 -Cafeteria: Food is stored here. If destroyed, health pickups will stop spawning.<br>
