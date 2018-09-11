@@ -57,6 +57,8 @@ Specific Rooms Aboard the Space Station<br>
 -Navigation Room: If destroyed, the minimap is deactivated.<br>
 -Reactor: If the reactor is destroyed, this results in an instant game over.<br>
 -Cloning Bay, will allow respawning of the player while its active<br>
+**9 Comparative Products**
+<br>The layout of the ship itself as well as the atmosphere of the game is reminiscent of games like the Dead Space series, with the RTS sections of the game resembling Warhammer 40k: Dawn of War. The difficulty and level layout is very similar to the way that Keep Talking and Nobody Explodes does its difficulty system involving differing times, as well as
 
 **9 HUD/Ui**
 
