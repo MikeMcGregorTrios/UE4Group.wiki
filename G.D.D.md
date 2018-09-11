@@ -16,6 +16,7 @@ Concept Notes
 Teens to Adults
 **3 Platforms**<br> 
 PC
+<br>
 **4 Gameplay**<br>The game starts 
 
 **5 Controls**<br>
@@ -43,9 +44,6 @@ Swarm Enemies-Lots of them, smaller/lower health
 Heavy Enemies-Take less damage yet will spawn less frequently
 Projectile Enemies- Possess ranged weapons
 Cold Storage Enemy- Large Boss-Like enemy, takes less damage deals much more
-
-
-
 
 **8 Buildings/Maps**
 Specific Rooms Aboard the Space Station
