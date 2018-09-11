@@ -13,29 +13,50 @@ Concept Notes
 -Second act will be lit primarily by flashlights and not much else in order to preserve the horror element.
 
 **2 Audience**<br>
+
+**3 Platforms**<br> 
+PC
+
+**4 Gameplay**<br>The game starts 
+
+**5 Controls**<br>
+**RTS**
+-Move cursor to edge of the screen to scroll,or use arrow keys
+-Left click to select units, hold left click and drag to select multiple
+-Right click while a unit is selected to move that unit
+-Right clicking on an object will interact with it
+**First Person**
+-WASD to move the character
+-Look around using the mouse
+-Right click will fire the weapon
+-Flashlight is attached to the rifle
+
+**6 Win / lose**<br>
+-Win Condition will be based on surviving until the waves are complete
+-Loss Conditions: If the Player character dies and there is not an active Cloning Bay present then they lose.
+-Loss Condition: If the Reactor Core is destroyed the player also loses
+
+**7 Enemies**<br>
+Base Enemies-take average damage,average health
+Swarm Enemies-Lots of them, smaller/lower health
+Heavy Enemies-Take less damage yet will spawn less frequently
+Projectile Enemies- Possess ranged weapons
+Cold Storage Enemy- Large Boss-Like enemy, takes less damage deals much more
+
+
+
+
+**8 Buildings/Maps**
 Specific Rooms Aboard the Space Station
 -Life Support: Oxygen reserves are here. If destroyed, health will steadily go down for all units.
 -Cafeteria: Food is stored here. If destroyed, health pickups will stop spawning.
 -Shielding: If shielding is destroyed, the enemy spawn rate will double.
 -Cold Storage: If destroyed, a powerful imprisoned enemy runs amok.
--Engines: 
+-Engines: Extend the amount of waves required to finish the level
 -Navigation Room: If destroyed, the minimap is deactivated.
 -Reactor: If the reactor is destroyed, this results in an instant game over.
-
-**3 Platforms**<br> PC
-
-**4 Gameplay**<br>The game starts 
-
-**5 Controls**<br>
-
-**6 Win / lose**<br>
-
-**7 Enemies**<br>
-
-**8 Buildings/Maps**
+-Cloning Bay, will allow respawning of the player while its active
 
 **8 HUD/Ui**
-
-**9 Buildings/Maps**
 
 **10 Menus**
