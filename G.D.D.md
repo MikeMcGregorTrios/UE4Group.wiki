@@ -39,22 +39,22 @@ PC
 -Loss Condition: If the Reactor Core is destroyed the player also loses
 
 **7 Enemies**<br>
-Base Enemies-take average damage,average health
-Swarm Enemies-Lots of them, smaller/lower health
-Heavy Enemies-Take less damage yet will spawn less frequently
-Projectile Enemies- Possess ranged weapons
-Cold Storage Enemy- Large Boss-Like enemy, takes less damage deals much more
+Base Enemies-take average damage,average health<br>
+Swarm Enemies-Lots of them, smaller/lower health<br>
+Heavy Enemies-Take less damage yet will spawn less frequently<br>
+Projectile Enemies- Possess ranged weapons<br>
+Cold Storage Enemy- Large Boss-Like enemy, takes less damage deals much more<br>
 
 **8 Buildings/Maps**
-Specific Rooms Aboard the Space Station
--Life Support: Oxygen reserves are here. If destroyed, health will steadily go down for all units.
--Cafeteria: Food is stored here. If destroyed, health pickups will stop spawning.
--Shielding: If shielding is destroyed, the enemy spawn rate will double.
--Cold Storage: If destroyed, a powerful imprisoned enemy runs amok.
--Engines: Extend the amount of waves required to finish the level
--Navigation Room: If destroyed, the minimap is deactivated.
--Reactor: If the reactor is destroyed, this results in an instant game over.
--Cloning Bay, will allow respawning of the player while its active
+Specific Rooms Aboard the Space Station<br>
+-Life Support: Oxygen reserves are here. If destroyed, health will steadily go down for all units.<br>
+-Cafeteria: Food is stored here. If destroyed, health pickups will stop spawning.<br>
+-Shielding: If shielding is destroyed, the enemy spawn rate will double.<br>
+-Cold Storage: If destroyed, a powerful imprisoned enemy runs amok.<br>
+-Engines: Extend the amount of waves required to finish the level<br>
+-Navigation Room: If destroyed, the minimap is deactivated.<br>
+-Reactor: If the reactor is destroyed, this results in an instant game over.<br>
+-Cloning Bay, will allow respawning of the player while its active<br>
 
 **9 HUD/Ui**
 
