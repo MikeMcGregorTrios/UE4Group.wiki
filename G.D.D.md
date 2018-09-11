@@ -13,7 +13,7 @@ Concept Notes
 -Second act will be lit primarily by flashlights and not much else in order to preserve the horror element.
 
 **2 Audience**<br>
-
+Teens to 
 **3 Platforms**<br> 
 PC
 
@@ -57,6 +57,6 @@ Specific Rooms Aboard the Space Station
 -Reactor: If the reactor is destroyed, this results in an instant game over.
 -Cloning Bay, will allow respawning of the player while its active
 
-**8 HUD/Ui**
+**9 HUD/Ui**
 
 **10 Menus**
