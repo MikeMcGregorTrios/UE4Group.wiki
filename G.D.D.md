@@ -22,9 +22,9 @@ Specific Rooms Aboard the Space Station
 -Navigation Room: If destroyed, the minimap is deactivated.
 -Reactor: If the reactor is destroyed, this results in an instant game over.
 
-**3 Platforms**<br>
+**3 Platforms**<br> PC
 
-**4 Gameplay**<br>
+**4 Gameplay**<br>The game starts 
 
 **5 Controls**<br>
 
