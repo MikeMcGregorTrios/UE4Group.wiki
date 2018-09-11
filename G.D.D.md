@@ -12,7 +12,7 @@ Concept Notes
 -Certain enemies will go to specific areas in particular, and some of these enemies will have better ways of taking them out in particular. For example, in the cafeteria a bunch of little creatures will swarm it; it might be best to have some of your team stationed here with flamethrowers, as that takes them out en masse.
 -Second act will be lit primarily by flashlights and not much else in order to preserve the horror element.
 
-**2 Audience**
+**2 Audience**<br>
 Specific Rooms Aboard the Space Station
 -Life Support: Oxygen reserves are here. If destroyed, health will steadily go down for all units.
 -Cafeteria: Food is stored here. If destroyed, health pickups will stop spawning.
@@ -22,15 +22,15 @@ Specific Rooms Aboard the Space Station
 -Navigation Room: If destroyed, the minimap is deactivated.
 -Reactor: If the reactor is destroyed, this results in an instant game over.
 
-**3 Platforms**
+**3 Platforms**<br>
 
-**4 Gameplay**
+**4 Gameplay**<br>
 
-**5 Controls**
+**5 Controls**<br>
 
-**6 Win / lose**
+**6 Win / lose**<br>
 
-**7 Enemies**
+**7 Enemies**<br>
 
 **8 Buildings/Maps**
 
