@@ -13,7 +13,7 @@ Concept Notes
 -Second act will be lit primarily by flashlights and not much else in order to preserve the horror element.
 
 **2 Audience**<br>
-Teens to Adults
+Teens to Adults<br>
 **3 Platforms**<br> 
 PC
 <br>
