@@ -22,16 +22,17 @@ PC
 **5 Controls**<br>
 **RTS**
 <br>
--Move cursor to edge of the screen to scroll,or use arrow keys
--Left click to select units, hold left click and drag to select multiple
--Right click while a unit is selected to move that unit
--Right clicking on an object will interact with it
+-Move cursor to edge of the screen to scroll,or use arrow keys<br>
+-Left click to select units, hold left click and drag to select multiple<br>
+-Right click while a unit is selected to move that unit<br>
+-Right clicking on an object will interact with it<br>
 <br>
-**First Person**<br>
--WASD to move the character
--Look around using the mouse
--Right click will fire the weapon
--Flashlight is attached to the rifle
+**First Person**
+<br>
+-WASD to move the character<br>
+-Look around using the mouse<br>
+-Right click will fire the weapon<br>
+-Flashlight is attached to the rifle<br>
 
 **6 Win / lose**<br>
 -Win Condition will be based on surviving until the waves are complete
