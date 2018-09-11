@@ -26,6 +26,7 @@ PC
 -Left click to select units, hold left click and drag to select multiple<br>
 -Right click while a unit is selected to move that unit<br>
 -Right clicking on an object will interact with it<br>
+-Moving a survivor to a designated spot will have them stand at post there during Phase 2
 <br>
 **First Person**
 <br>
