@@ -5,7 +5,7 @@ Concept Notes
 -Horror RTS
 -Dead Space-like (comps)
 
-**1 Concept**
+**1 Concept**<br>
 -Start in one room; everything is lit, but time is a factor. You have a time limit in this first section, which is in a third-person RTS style. The lights will periodically flicker on and off as the time limit gets lower. Your goal is to look for survivors and weapons.
 -The second phase of the game is in a first-person perspective, and it begins once the time limit in the first phase ends; this is where the horror kicks in, as now your goal is to fight for survival against the attacking aliens with the materials and survivors you've gathered.
 -Inventory system: You can carry lots of weapons, and you can divide them among the survivors.
