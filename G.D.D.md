@@ -13,18 +13,19 @@ Concept Notes
 -Second act will be lit primarily by flashlights and not much else in order to preserve the horror element.
 
 **2 Audience**<br>
-Teens to 
+Teens to Adults
 **3 Platforms**<br> 
 PC
-
 **4 Gameplay**<br>The game starts 
 
 **5 Controls**<br>
 **RTS**
+<br>
 -Move cursor to edge of the screen to scroll,or use arrow keys
 -Left click to select units, hold left click and drag to select multiple
 -Right click while a unit is selected to move that unit
 -Right clicking on an object will interact with it
+<br>
 **First Person**
 -WASD to move the character
 -Look around using the mouse
