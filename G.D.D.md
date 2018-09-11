@@ -61,5 +61,11 @@ Specific Rooms Aboard the Space Station<br>
 <br>The layout of the ship itself as well as the atmosphere of the game is reminiscent of games like the Dead Space series, with the RTS sections of the game resembling Warhammer 40k: Dawn of War. The difficulty and level layout is very similar to the way that Keep Talking and Nobody Explodes does its difficulty system involving differing times, as well as
 
 **9 HUD/Ui**
+RTS UI
+-Survivor Counter
+-Inventory: If you don't have a piece of equipment, it will be greyed out. There will be a number next to each piece of equipment showing how much you have of it.
+-Bottom left will feature minimap.
+-Button that triggers a menu: Save and Load (later goal), Return to Game, Quit to Menu
+-UI may be mostly localized to right side of screen.
 
 **10 Menus**
