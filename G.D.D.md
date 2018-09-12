@@ -59,3 +59,9 @@ RTS UI<br>
 -UI may be mostly localized to right side of screen.
 ![](https://cdn.discordapp.com/attachments/489574851493756929/489574902450356234/HorrorHUD.png)
 **9 Menus**
+![](https://cdn.discordapp.com/attachments/489574851493756929/489574941608640514/HorrorStartMenu.png)
+**Main Menu**
+![](https://cdn.discordapp.com/attachments/489574851493756929/489574918883770369/HorrorLevelSelect.png)
+**Level Select**
+![](https://cdn.discordapp.com/attachments/489574851493756929/489574930585878528/HorrorPauseMenu.png)
+**Pause Menu**
