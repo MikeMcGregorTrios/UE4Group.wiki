@@ -17,7 +17,7 @@ Teens to Adults<br>
 **3 Platforms**<br> 
 PC
 <br>
-**4 Gameplay**<br>The game starts 
+**4 Gameplay**<br> The game starts In the RTS perspective, with the Player controlling a Soldier stationed aboard the spacecraft Experian, and the craft has been assailed by a swarm of dangerous aliens. The Player needs to search throughout the ship as power slowly drains from the lighting system, with a timer , finding weapons and civilians, equipping the civilians for the coming assault.The civilians can be placed at designated locations in order to defend specific rooms, and the goal is to find the locations of the Reactor and several special rooms that if destroyed are a detriment to the player. When the <br>
 
 **5 Controls**<br>
 **RTS**
