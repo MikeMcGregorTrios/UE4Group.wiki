@@ -1,4 +1,4 @@
-Fear The Light 
+![](https://cdn.discordapp.com/attachments/489574851493756929/489574902450356234/HorrorHUD.png)Fear The Light 
 Game Design Document
 
 Concept Notes
