@@ -52,11 +52,11 @@ Specific Rooms Aboard the Space Station<br>
 
 **8 HUD/Ui**<br>
 RTS UI<br>
--Survivor Counter
--Inventory: If you don't have a piece of equipment, it will be greyed out. There will be a number next to each piece of equipment showing how much you have of it.
--Bottom left will feature minimap.
--Button that triggers a menu: Save and Load (later goal), Return to Game, Quit to Menu
--UI may be mostly localized to right side of screen.
+-Survivor Counter<br>
+-Inventory: If you don't have a piece of equipment, it will be greyed out. There will be a number next to each piece of equipment showing how much you have of it.<br>
+-Bottom left will feature minimap.<br>
+-Button that triggers a menu: Save and Load (later goal), Return to Game, Quit to Menu<br>
+-UI may be mostly localized to right side of screen.<br>
 ![](https://cdn.discordapp.com/attachments/489574851493756929/489574902450356234/HorrorHUD.png)
 **9 Menus**
 **Main Menu**
