@@ -17,37 +17,28 @@ Teens to Adults<br>
 **3 Platforms**<br> 
 PC
 <br>
-**4 Gameplay**<br> The game starts In the RTS perspective, with the Player controlling a Soldier stationed aboard the spacecraft Experian, and the craft has been assailed by a swarm of dangerous aliens. The Player needs to search throughout the ship as power slowly drains from the lighting system, with a timer , finding weapons and civilians, equipping the civilians for the coming assault.The civilians can be placed at designated locations in order to defend specific rooms, and the goal is to find the locations of the Reactor and several special rooms that if destroyed are a detriment to the player. When the <br>
+**4 Gameplay**<br> The game starts In the RTS perspective, with the Player controlling a Soldier stationed aboard the spacecraft Experian, and the craft has been assailed by a swarm of dangerous aliens. The Player needs to search throughout the ship as power slowly drains from the lighting system with a timer, finding weapons and civilians, equipping the civilians for the coming assault.The civilians can be placed at designated locations in order to defend specific rooms, and the goal is to find the locations of the Reactor and several special rooms that if destroyed are a detriment to the player. When the time runs out, the game moves to a first person perspective, with all of the lights going out and the player needing to rely on a flashlight for navigating the map, and you equip your weapon in order to assist the civilians. When the waves complete and the Reactor is still standing, the player wins the level.<br>
+**Weapons**:<br>
 
-**5 Controls**<br>
-**RTS**
-<br>
--Move cursor to edge of the screen to scroll,or use arrow keys<br>
--Left click to select units, hold left click and drag to select multiple<br>
--Right click while a unit is selected to move that unit<br>
--Right clicking on an object will interact with it<br>
--Moving a survivor to a designated spot will have them stand at post there during Phase 2
-<br>
-**First Person**
-<br>
--WASD to move the character<br>
--Look around using the mouse<br>
--Right click will fire the weapon<br>
--Flashlight is attached to the rifle<br>
+-Assault Rifle(Basic)<br>
+-FlameThrower(Smaller Enemies)<br>
+-Pistol(weapon for the player)<br>
+-Rpg(AOE, strong vs armored enemies)<br>
+-Taser Rifle(brief stuns on impact)<br>
 
-**6 Win / lose**<br>
+**5 Win / lose**<br>
 -Win Condition will be based on surviving until the waves are complete
 -Loss Conditions: If the Player character dies and there is not an active Cloning Bay present then they lose.
 -Loss Condition: If the Reactor Core is destroyed the player also loses
 
-**7 Enemies**<br>
+**6 Enemies**<br>
 Base Enemies-take average damage,average health<br>
 Swarm Enemies-Lots of them, smaller/lower health<br>
 Heavy Enemies-Take less damage yet will spawn less frequently<br>
 Projectile Enemies- Possess ranged weapons<br>
 Cold Storage Enemy- Large Boss-Like enemy, takes less damage deals much more<br>
 
-**8 Buildings/Maps**<br>
+**7 Buildings/Maps**<br>
 Specific Rooms Aboard the Space Station<br>
 -Life Support: Oxygen reserves are here. If destroyed, health will steadily go down for all units.<br>
 -Cafeteria: Food is stored here. If destroyed, health pickups will stop spawning.<br>
@@ -58,9 +49,9 @@ Specific Rooms Aboard the Space Station<br>
 -Reactor: If the reactor is destroyed, this results in an instant game over.<br>
 -Cloning Bay, will allow respawning of the player while its active<br>
 **9 Comparative Products**
-<br>The layout of the ship itself as well as the atmosphere of the game is reminiscent of games like the Dead Space series, with the RTS sections of the game resembling Warhammer 40k: Dawn of War. The difficulty and level layout is very similar to the way that Keep Talking and Nobody Explodes does its difficulty system involving differing times, as well as
+<br>The layout of the ship itself as well as the atmosphere of the game is reminiscent of games like the Dead Space series, with the RTS sections of the game resembling Warhammer 40k: Dawn of War. The difficulty and level layout is very similar to the way that Keep Talking and Nobody Explodes does its difficulty system involving differing times, as well as differing number of modules per level(bomb).<br>
 
-**9 HUD/Ui**
+**8 HUD/Ui**
 RTS UI
 -Survivor Counter
 -Inventory: If you don't have a piece of equipment, it will be greyed out. There will be a number next to each piece of equipment showing how much you have of it.
@@ -68,4 +59,4 @@ RTS UI
 -Button that triggers a menu: Save and Load (later goal), Return to Game, Quit to Menu
 -UI may be mostly localized to right side of screen.
 
-**10 Menus**
+**9 Menus**
