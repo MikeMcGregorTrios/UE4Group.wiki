@@ -19,7 +19,6 @@ PC
 <br>
 **4 Gameplay**<br> The game starts In the RTS perspective, with the Player controlling a Soldier stationed aboard the spacecraft Experian, and the craft has been assailed by a swarm of dangerous aliens. The Player needs to search throughout the ship as power slowly drains from the lighting system with a timer, finding weapons and civilians, equipping the civilians for the coming assault.The civilians can be placed at designated locations in order to defend specific rooms, and the goal is to find the locations of the Reactor and several special rooms that if destroyed are a detriment to the player. When the time runs out, the game moves to a first person perspective, with all of the lights going out and the player needing to rely on a flashlight for navigating the map, and you equip your weapon in order to assist the civilians. When the waves complete and the Reactor is still standing, the player wins the level.<br>
 **Weapons**:<br>
-
 -Assault Rifle(Basic)<br>
 -FlameThrower(Smaller Enemies)<br>
 -Pistol(weapon for the player)<br>
@@ -51,8 +50,8 @@ Specific Rooms Aboard the Space Station<br>
 **9 Comparative Products**
 <br>The layout of the ship itself as well as the atmosphere of the game is reminiscent of games like the Dead Space series, with the RTS sections of the game resembling Warhammer 40k: Dawn of War. The difficulty and level layout is very similar to the way that Keep Talking and Nobody Explodes does its difficulty system involving differing times, as well as differing number of modules per level(bomb).<br>
 
-**8 HUD/Ui**
-RTS UI
+**8 HUD/Ui**<br>
+RTS UI<br>
 -Survivor Counter
 -Inventory: If you don't have a piece of equipment, it will be greyed out. There will be a number next to each piece of equipment showing how much you have of it.
 -Bottom left will feature minimap.
