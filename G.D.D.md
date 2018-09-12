@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/489574851493756929/489574902450356234/HorrorHUD.png)Fear The Light 
+Fear The Light 
 Game Design Document
 
 Concept Notes
@@ -57,5 +57,5 @@ RTS UI<br>
 -Bottom left will feature minimap.
 -Button that triggers a menu: Save and Load (later goal), Return to Game, Quit to Menu
 -UI may be mostly localized to right side of screen.
-
+![](https://cdn.discordapp.com/attachments/489574851493756929/489574902450356234/HorrorHUD.png)
 **9 Menus**
