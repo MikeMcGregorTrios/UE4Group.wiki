@@ -102,4 +102,31 @@ What do you plan on accomplishing by tomorrow? The rest of the menus as well as 
 What have you done since yesterday? Worked on AI testing using Pawn Sensing
 Are there any problems standing in your way? None
 What do you plan on accomplishing by tomorrow? Flocking behavior
+<br>
+<br>
+<br>
+SCRUM MONDAY SEPT.17 2018
+Alex: What have you done since yesterday? Recorded SFX. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Collecting more sound effects.
+
+Andrey: What have you done since yesterday? Worked on win/lose conditions/ Death cam. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Merge/ start next section.
+
+Dylan: What have you done since yesterday? Finished TOPDOWN camera/ merged into build. Are there any problems standing in your way? What do you plan on accomplishing by tomorrow?v No. Having as much work up to date/ merged with build.
+
+Erick: What have you done since yesterday? Gathered more assets, and started putting into project. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Have all the assets I've gathered into the project.
+
+Dean: What have you done since yesterday? N/A Are there any problems standing in your way? N/A What do you plan on accomplishing by tomorrow? N/A
+
+Ryan: What have you done since yesterday? N/A. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Begin level design.
+
+Mark: What have you done since yesterday? N/A. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Projectiles???
+
+Mike: What have you done since yesterday? Tweaked map generator/ continue working on map generator. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Generate/ color coat special rooms.
+
+Rick: What have you done since yesterday? N/A. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Working on HUD for TOPDOWN/ RTS and map loading
+
+Stephen: What have you done since yesterday? Some AI testing. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Finalize on AI/ Sound proximity???
+
+DICKS EVERYWHERE 
+
+
 
