@@ -126,6 +126,29 @@ Rick: What have you done since yesterday? N/A. Are there any problems standing i
 
 Stephen: What have you done since yesterday? Some AI testing. Are there any problems standing in your way? No. What do you plan on accomplishing by tomorrow? Finalize on AI/ Sound proximity???
 
+
+
+
+
+Alex: What have you done since yesterday? collected Debris assets Are there any problems standing in your way? No What do you plan on accomplishing by tomorrow? gather more and find something new to do
+
+Andrey: What have you done since yesterday? created door class and spawn point for enemies Are there any problems standing in your way?No What do you plan on accomplishing by tomorrow? finish emery logic work with steve
+
+Dylan: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow?
+
+Erick: What have you done since yesterday? NPC for rts portion able to move Are there any problems standing in your way?Github problems fix github finish npc alertness What do you plan on accomplishing by tomorrow?
+
+Dean: What have you done since yesterday? started work on timer Are there any problems standing in your way? Nothing What do you plan on accomplishing by tomorrow? ricks help
+
+Ryan: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow?
+
+Mark: What have you done since yesterday? started particle emitter for project Are there any problems standing in your way?NA What do you plan on accomplishing by tomorrow? finish projectile
+
+Mike: What have you done since yesterday? Got the level menu loading the appropriate values to build the level Are there any problems standing in your way? No What do you plan on accomplishing by tomorrow? finish fixes
+
+Rick: What have you done since yesterday? fixed player health system helpped dean Are there any problems standing in your way?NO What do you plan on accomplishing by tomorrow?help erick and dene
+
+Stephen: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow?
 DICKS EVERYWHERE 
 
 
