@@ -140,7 +140,7 @@ Erick: What have you done since yesterday? NPC for rts portion able to move Are 
 
 Dean: What have you done since yesterday? started work on timer Are there any problems standing in your way? Nothing What do you plan on accomplishing by tomorrow? ricks help
 
-Ryan: What have you done since yesterday? Are there any problems standing in your way? What do you plan on accomplishing by tomorrow?
+Ryan: What have you done since yesterday? imported assets for rooms Are there any problems standing in your way? knowledge on apply assets go whereWhat do you plan on accomplishing by tomorrow?finalize room asset and make first special room
 
 Mark: What have you done since yesterday? started particle emitter for project Are there any problems standing in your way?NA What do you plan on accomplishing by tomorrow? finish projectile
 
